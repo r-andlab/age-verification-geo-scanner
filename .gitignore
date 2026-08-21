@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Scanner output
+output/
+*.log
+
+# Generated analysis output
+analysis/compliance/per_state_compliance.csv
+
+# Testing
+.pytest_cache/
+.coverage
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp

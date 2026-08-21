@@ -1,0 +1,17 @@
+{
+  "TX": {
+    "server": "http://pr.oxylabs.io:7777",
+    "username": "customer-USER-cc-us-st-us_tx",
+    "password": "YOUR_PASSWORD"
+  },
+  "CA": {
+    "server": "http://pr.oxylabs.io:7777",
+    "username": "customer-USER-cc-us-st-us_ca",
+    "password": "YOUR_PASSWORD"
+  },
+  "UT": {
+    "server": "http://pr.oxylabs.io:7777",
+    "username": "customer-USER-cc-us-st-us_ut",
+    "password": "YOUR_PASSWORD"
+  }
+}
