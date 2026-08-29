@@ -113,6 +113,10 @@ See [analysis/compliance/README.md](analysis/compliance/README.md) for the compl
 definition and outputs. Subfolders for the consumption and circumvention studies will be added
 alongside it.
 
+## Statistics
+
+All code to reproduce the statistical analysis is found in `stats`, including a [stats/README.md](stats/README.md) 
+
 ## Library use
 
 ```python
